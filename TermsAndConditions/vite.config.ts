@@ -5,5 +5,5 @@ import react from '@vitejs/plugin-react'
 // If your repo is at username.github.io/repo-name, change to: base: '/repo-name/'
 export default defineConfig({
   plugins: [react()],
-  base: './',
+  base: '/formula-reaction-time/',
 })
